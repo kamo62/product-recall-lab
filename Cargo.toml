@@ -1,0 +1,8 @@
+[package]
+name = "product-recall-lab"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline product genealogy and recall classification starter using synthetic EPCIS-shaped data"
+
+[dependencies]

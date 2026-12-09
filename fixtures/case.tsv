@@ -1,0 +1,9 @@
+# Whitespace-delimited lab contract.
+root suspect urn:epc:id:sgtin:0614141.107346.1001
+root clean urn:epc:id:sgtin:0614141.107346.1002
+transform urn:epc:id:sgtin:0614141.107346.1001 urn:epc:id:sgtin:0614141.107346.2001 urn:epc:id:sgtin:0614141.107346.2002
+transform urn:epc:id:sgtin:0614141.107346.1002 urn:epc:id:sgtin:0614141.107346.2003
+shipment SHIP-001 urn:epc:id:sgtin:0614141.107346.2001 linked
+shipment SHIP-002 urn:epc:id:sgtin:0614141.107346.2003 linked
+shipment SHIP-003 urn:epc:id:sgtin:0614141.107346.2999 missing
+return urn:epc:id:sgtin:0614141.107346.2002 1
