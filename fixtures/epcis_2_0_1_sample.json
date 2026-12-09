@@ -1,0 +1,75 @@
+{
+  "@context": [
+    "https://ref.gs1.org/standards/epcis/2.0.1/epcis-context.jsonld",
+    {"starter": "https://example.org/product-recall-lab/"}
+  ],
+  "type": "EPCISDocument",
+  "schemaVersion": "2.0",
+  "creationDate": "2026-12-09T08:00:00Z",
+  "epcisBody": {
+    "eventList": [
+      {
+        "type": "TransformationEvent",
+        "eventTime": "2026-12-08T08:00:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "inputEPCList": ["urn:epc:id:sgtin:0614141.107346.1001"],
+        "outputEPCList": ["urn:epc:id:sgtin:0614141.107346.2001", "urn:epc:id:sgtin:0614141.107346.2002"],
+        "bizStep": "transforming"
+      },
+      {
+        "type": "TransformationEvent",
+        "eventTime": "2026-12-08T08:05:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "inputEPCList": ["urn:epc:id:sgtin:0614141.107346.1002"],
+        "outputEPCList": ["urn:epc:id:sgtin:0614141.107346.2003"],
+        "bizStep": "transforming"
+      },
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2026-12-08T09:00:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "epcList": ["urn:epc:id:sgtin:0614141.107346.2001"],
+        "action": "OBSERVE",
+        "bizStep": "shipping",
+        "disposition": "in_transit"
+      },
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2026-12-08T09:10:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "epcList": ["urn:epc:id:sgtin:0614141.107346.2003"],
+        "action": "OBSERVE",
+        "bizStep": "shipping",
+        "disposition": "in_transit"
+      },
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2026-12-08T09:20:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "epcList": ["urn:epc:id:sgtin:0614141.107346.2999"],
+        "action": "OBSERVE",
+        "bizStep": "shipping",
+        "disposition": "in_transit",
+        "starter:traceLinkStatus": "missing"
+      },
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2026-12-08T10:00:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "epcList": ["urn:epc:id:sgtin:0614141.107346.2002"],
+        "action": "OBSERVE",
+        "bizStep": "shipping",
+        "disposition": "in_transit"
+      },
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2026-12-08T12:00:00+02:00",
+        "eventTimeZoneOffset": "+02:00",
+        "epcList": ["urn:epc:id:sgtin:0614141.107346.2002"],
+        "action": "OBSERVE",
+        "bizStep": "receiving",
+        "disposition": "active"
+      }
+    ]
+  }
+}

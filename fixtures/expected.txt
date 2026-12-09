@@ -1,0 +1,6 @@
+Shipment decisions:
+  SHIP-001 urn:epc:id:sgtin:0614141.107346.2001 confirmed
+  SHIP-002 urn:epc:id:sgtin:0614141.107346.2003 excluded
+  SHIP-003 urn:epc:id:sgtin:0614141.107346.2999 unresolved
+Returned stock:
+  urn:epc:id:sgtin:0614141.107346.2002 1 confirmed
